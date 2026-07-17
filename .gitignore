@@ -1,0 +1,21 @@
+# === Backend (.NET) ===
+backend/bin/
+backend/obj/
+*.db
+*.db-shm
+*.db-wal
+
+# === Frontend (React/Vite) ===
+frontend/node_modules/
+frontend/dist/
+
+# === IDE ===
+.vs/
+.vscode/
+*.suo
+*.user
+*.sln.docstates
+
+# === OS ===
+Thumbs.db
+.DS_Store
