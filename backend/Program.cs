@@ -1,4 +1,6 @@
 using backend.Models;
+using backend.Data;
+using backend.Services;
 using Microsoft.EntityFrameworkCore;
 
 var builder = WebApplication.CreateBuilder(args);
@@ -6,6 +8,12 @@ var builder = WebApplication.CreateBuilder(args);
 // Configuração do Entity Framework Core com SQLite
 builder.Services.AddDbContext<AppDbContext>(options =>
     options.UseSqlite("Data Source=app.db"));
+
+// Registro dos Serviços (Camada de negócio)
+builder.Services.AddScoped<PessoaService>();
+builder.Services.AddScoped<TransacaoService>();
+builder.Services.AddScoped<TotaisService>();
+
 // Adiciona suporte a Controllers (padrão MVC para organizar os endpoints da API)
 builder.Services.AddControllers();
 

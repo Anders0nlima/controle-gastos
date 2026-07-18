@@ -1,6 +1,6 @@
 using Microsoft.EntityFrameworkCore;
-
-namespace backend.Models
+using backend.Models;
+namespace backend.Data
 {
     public class AppDbContext : DbContext
     {
