@@ -5,6 +5,11 @@ using Microsoft.EntityFrameworkCore;
 
 namespace backend.Services
 {
+    /// <summary>
+    /// Classe de serviço para concentrar a lógica de negócio referente a Pessoas.
+    /// Intermedeia a comunicação entre o Controller (recebimento das requisições HTTP)
+    /// e o DbContext (persistência de dados no SQLite).
+    /// </summary>
     public class PessoaService
     {
         private readonly AppDbContext _context;

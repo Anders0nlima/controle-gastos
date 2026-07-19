@@ -5,6 +5,11 @@ using System;
 
 namespace backend.Controllers
 {
+    /// <summary>
+    /// Controller responsável pelos endpoints de Transações.
+    /// Trata exceções da camada de serviço, retornando status 400 (Bad Request)
+    /// quando regras de negócio são violadas (ex: menor de idade cadastrando receita).
+    /// </summary>
     [ApiController]
     [Route("api/[controller]")]
     public class TransacoesController : ControllerBase

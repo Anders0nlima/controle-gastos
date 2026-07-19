@@ -3,6 +3,11 @@ using System.ComponentModel.DataAnnotations;
 
 namespace backend.Models
 {
+    /// <summary>
+    /// Entidade que representa uma Pessoa no banco de dados.
+    /// Armazena os dados básicos para o cadastro e serve como 
+    /// base (ForeignKey) para o cadastro de Transações.
+    /// </summary>
     public class Pessoa
     {
         [Key]

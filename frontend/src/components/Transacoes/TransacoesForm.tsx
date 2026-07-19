@@ -8,6 +8,12 @@ interface TransacoesFormProps {
   onSubmit: (data: CriarTransacaoDto) => Promise<void>;
 }
 
+/**
+ * Componente de Formulário para registrar novas transações.
+ * 
+ * REGRA DE NEGÓCIO: Se a pessoa selecionada tiver menos de 18 anos, 
+ * o sistema obriga a transação a ser do tipo "Despesa" e desabilita "Receita".
+ */
 const TransacoesForm = ({ pessoas, onSuccess, onSubmit }: TransacoesFormProps) => {
   const [descricao, setDescricao] = useState('');
   const [valor, setValor] = useState('');

@@ -5,6 +5,11 @@ using Microsoft.EntityFrameworkCore;
 
 namespace backend.Services
 {
+    /// <summary>
+    /// Classe de serviço para concentrar a lógica de negócio referente a Transações.
+    /// Realiza também as validações principais (como a regra de menores de 18 anos)
+    /// antes de persistir os dados no banco.
+    /// </summary>
     public class TransacaoService
     {
         private readonly AppDbContext _context;

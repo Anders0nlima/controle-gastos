@@ -5,6 +5,10 @@ using Microsoft.EntityFrameworkCore;
 
 namespace backend.Services
 {
+    /// <summary>
+    /// Serviço que concentra a lógica de consulta e cálculo dos totais da aplicação.
+    /// Utiliza LINQ para percorrer as pessoas e transações agregando os valores.
+    /// </summary>
     public class TotaisService
     {
         private readonly AppDbContext _context;

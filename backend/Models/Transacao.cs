@@ -9,6 +9,10 @@ namespace backend.Models
         Receita = 1
     }
 
+    /// <summary>
+    /// Entidade que representa uma transação financeira (Receita ou Despesa) de uma pessoa.
+    /// Contém a chave estrangeira (PessoaId) que garante o vínculo com a entidade Pessoa.
+    /// </summary>
     public class Transacao
     {
         [Key]

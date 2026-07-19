@@ -4,6 +4,10 @@ using Microsoft.AspNetCore.Mvc;
 
 namespace backend.Controllers
 {
+    /// <summary>
+    /// Controller responsável por expor os endpoints da API para a entidade Pessoa.
+    /// Recebe as chamadas HTTP do front-end e delega as operações para o PessoaService.
+    /// </summary>
     [ApiController]
     [Route("api/[controller]")]
     public class PessoasController : ControllerBase
