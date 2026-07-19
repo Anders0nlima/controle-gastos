@@ -11,21 +11,21 @@ const Sidebar = () => {
           to="/pessoas" 
           className={({ isActive }) => `nav-link ${isActive ? 'active' : ''}`}
         >
-          <span className="nav-icon">👤</span> Pessoas
+          <span className="nav-icon"></span> Pessoas
         </NavLink>
         
         <NavLink 
           to="/transacoes" 
           className={({ isActive }) => `nav-link ${isActive ? 'active' : ''}`}
         >
-          <span className="nav-icon">💸</span> Transações
+          <span className="nav-icon"></span> Transações
         </NavLink>
 
         <NavLink 
           to="/totais" 
           className={({ isActive }) => `nav-link ${isActive ? 'active' : ''}`}
         >
-          <span className="nav-icon">📊</span> Dashboard
+          <span className="nav-icon"></span> Dashboard
         </NavLink>
       </nav>
     </aside>

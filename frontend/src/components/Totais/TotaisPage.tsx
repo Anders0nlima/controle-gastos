@@ -59,25 +59,6 @@ const TotaisPage = () => {
         <h1>Dashboard de Totais</h1>
       </div>
 
-      <div className="dashboard-grid">
-        <div className="stat-card receitas">
-          <div className="stat-label">Total de Receitas</div>
-          <div className="stat-value receita">+{formatCurrency(totais.totalGeralReceitas)}</div>
-        </div>
-        
-        <div className="stat-card despesas">
-          <div className="stat-label">Total de Despesas</div>
-          <div className="stat-value despesa">-{formatCurrency(totais.totalGeralDespesas)}</div>
-        </div>
-        
-        <div className={`stat-card ${isSaldoGeralPositivo ? 'saldo-positivo' : 'saldo-negativo'}`}>
-          <div className="stat-label">Saldo Geral</div>
-          <div className={`stat-value ${isSaldoGeralPositivo ? 'saldo-positivo' : 'saldo-negativo'}`}>
-            {formatCurrency(totais.saldoGeral)}
-          </div>
-        </div>
-      </div>
-
       <div className="page-header" style={{ marginBottom: 'var(--spacing-md)' }}>
         <h2>Saldos por Pessoa</h2>
       </div>
@@ -117,6 +98,29 @@ const TotaisPage = () => {
           })}
         </div>
       )}
+
+      <div className="page-header" style={{ marginTop: 'var(--spacing-xl)', marginBottom: 'var(--spacing-md)', borderTop: '1px solid #eaedf1', paddingTop: 'var(--spacing-lg)' }}>
+        <h2>Total Geral</h2>
+      </div>
+
+      <div className="dashboard-grid">
+        <div className="stat-card receitas">
+          <div className="stat-label">Total de Receitas</div>
+          <div className="stat-value receita">+{formatCurrency(totais.totalGeralReceitas)}</div>
+        </div>
+        
+        <div className="stat-card despesas">
+          <div className="stat-label">Total de Despesas</div>
+          <div className="stat-value despesa">-{formatCurrency(totais.totalGeralDespesas)}</div>
+        </div>
+        
+        <div className={`stat-card ${isSaldoGeralPositivo ? 'saldo-positivo' : 'saldo-negativo'}`}>
+          <div className="stat-label">Saldo Líquido</div>
+          <div className={`stat-value ${isSaldoGeralPositivo ? 'saldo-positivo' : 'saldo-negativo'}`}>
+            {formatCurrency(totais.saldoGeral)}
+          </div>
+        </div>
+      </div>
     </div>
   );
 };
