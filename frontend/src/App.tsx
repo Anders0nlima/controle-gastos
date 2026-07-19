@@ -1,25 +1,23 @@
-import { BrowserRouter as Router, Routes, Route, Navigate } from 'react-router-dom'
-import './App.css'
+import { BrowserRouter as Router, Routes, Route, Navigate } from 'react-router-dom';
+import Layout from './components/Layout/Layout';
+import PessoasPage from './components/Pessoas/PessoasPage';
+import TransacoesPage from './components/Transacoes/TransacoesPage';
+import TotaisPage from './components/Totais/TotaisPage';
+import './App.css';
 
-/**
- * Componente raiz da aplicação.
- * Configura o roteamento principal entre as páginas:
- * - /pessoas: Gerenciamento de pessoas
- * - /transacoes: Registro de transações
- * - /totais: Dashboard de consulta de totais
- */
 function App() {
   return (
     <Router>
-      <div className="app">
-        <h1>Controle de Gastos</h1>
-        <p>Aplicação em construção...</p>
+      <Layout>
         <Routes>
           <Route path="/" element={<Navigate to="/pessoas" replace />} />
+          <Route path="/pessoas" element={<PessoasPage />} />
+          <Route path="/transacoes" element={<TransacoesPage />} />
+          <Route path="/totais" element={<TotaisPage />} />
         </Routes>
-      </div>
+      </Layout>
     </Router>
-  )
+  );
 }
 
-export default App
+export default App;

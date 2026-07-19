@@ -1,8 +1,4 @@
-/* Reset e estilos globais da aplicação */
+/* Estilos globais adicionais, a maioria está no index.css */
 .app {
-  display: flex;
-  flex-direction: column;
-  align-items: center;
-  justify-content: center;
-  min-height: 100vh;
+  width: 100%;
 }
